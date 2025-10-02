@@ -1,0 +1,32 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/bin/Debug/net8.0/CQRSGift.Domain.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/bin/Debug/net8.0/CQRSGift.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/bin/Debug/net8.0/CQRSGift.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/refint/CQRSGift.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/ref/CQRSGift.Domain.dll
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.csproj.AssemblyReference.cache
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.AssemblyInfoInputs.cache
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.AssemblyInfo.cs
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.dll
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/refint/CQRSGift.Domain.dll
+/home/milkyway/CQRSGift/src/CQRSGift.Domain/obj/Debug/net8.0/CQRSGift.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\CQRSGift.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\CQRSGift.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\CQRSGift.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\CQRSGift.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\CQRSGift.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\CQRSGift.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\refint\CQRSGift.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\CQRSGift.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\bin\Debug\net8.0\CQRSGift.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\bin\Debug\net8.0\CQRSGift.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\bin\Debug\net8.0\CQRSGift.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.Domain\obj\Debug\net8.0\ref\CQRSGift.Domain.dll

@@ -1,0 +1,33 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/bin/Debug/net8.0/CQRSCharacter.APP.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/bin/Debug/net8.0/CQRSCharacter.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/bin/Debug/net8.0/CQRSCharacter.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/bin/Debug/net8.0/CQRSCharacter.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/bin/Debug/net8.0/CQRSCharacter.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSPlay.49FCE8FD.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/refint/CQRSCharacter.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/ref/CQRSCharacter.APP.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/refint/CQRSCharacter.APP.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.APP/obj/Debug/net8.0/CQRSCharacter.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSCharacter.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\refint\CQRSCharacter.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSCharacter.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\bin\Debug\net8.0\CQRSCharacter.APP.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\bin\Debug\net8.0\CQRSCharacter.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\bin\Debug\net8.0\CQRSCharacter.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\bin\Debug\net8.0\CQRSCharacter.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\bin\Debug\net8.0\CQRSCharacter.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSCharacter.APP.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSCharacter.APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSCharacter.APP.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSCharacter.APP.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSCharacter.APP.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\CQRSChar.CB1A21B1.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.APP\obj\Debug\net8.0\ref\CQRSCharacter.APP.dll

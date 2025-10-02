@@ -1,0 +1,41 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.Infastructure.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.Infastructure.runtimeconfig.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/bin/Debug/net8.0/CQRSCharacter.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSPlay.F70DF49E.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/refint/CQRSCharacter.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.genruntimeconfig.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/ref/CQRSCharacter.Infastructure.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/refint/CQRSCharacter.Infastructure.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Infastructure/obj/Debug/net8.0/CQRSCharacter.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\refint\CQRSCharacter.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.Infastructure.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.Infastructure.runtimeconfig.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\bin\Debug\net8.0\CQRSCharacter.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSChar.AF8BE7AD.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\CQRSCharacter.Infastructure.genruntimeconfig.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Infastructure\obj\Debug\net8.0\ref\CQRSCharacter.Infastructure.dll

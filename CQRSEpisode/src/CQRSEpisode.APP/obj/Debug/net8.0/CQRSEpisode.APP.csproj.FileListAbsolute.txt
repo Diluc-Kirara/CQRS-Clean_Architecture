@@ -1,0 +1,33 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/bin/Debug/net8.0/CQRSEpisode.APP.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/bin/Debug/net8.0/CQRSEpisode.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/bin/Debug/net8.0/CQRSEpisode.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/bin/Debug/net8.0/CQRSEpisode.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/bin/Debug/net8.0/CQRSEpisode.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSPlay.49FCE8FD.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/refint/CQRSEpisode.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/ref/CQRSEpisode.APP.dll
+/home/milkyway/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.dll
+/home/milkyway/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/refint/CQRSEpisode.APP.dll
+/home/milkyway/CQRSEpisode/src/CQRSEpisode.APP/obj/Debug/net8.0/CQRSEpisode.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpisode.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\refint\CQRSEpisode.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpisode.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\bin\Debug\net8.0\CQRSEpisode.APP.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\bin\Debug\net8.0\CQRSEpisode.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\bin\Debug\net8.0\CQRSEpisode.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\bin\Debug\net8.0\CQRSEpisode.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\bin\Debug\net8.0\CQRSEpisode.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpisode.APP.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpisode.APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpisode.APP.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpisode.APP.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpisode.APP.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\CQRSEpis.C37CAF06.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSEpisode\src\CQRSEpisode.APP\obj\Debug\net8.0\ref\CQRSEpisode.APP.dll

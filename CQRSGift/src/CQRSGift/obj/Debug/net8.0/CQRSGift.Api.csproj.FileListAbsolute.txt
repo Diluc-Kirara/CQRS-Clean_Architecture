@@ -1,0 +1,7 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift\obj\Debug\net8.0\CQRSGift.Api.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift\obj\Debug\net8.0\CQRSGift.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift\obj\Debug\net8.0\CQRSGift.Api.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift\obj\Debug\net8.0\CQRSGift.Api.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift\obj\Debug\net8.0\CQRSGift.Api.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift\obj\Debug\net8.0\CQRSGift.Api.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,33 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/bin/Debug/net8.0/CQRSVillain.APP.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/bin/Debug/net8.0/CQRSVillain.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/bin/Debug/net8.0/CQRSVillain.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/bin/Debug/net8.0/CQRSVillain.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/bin/Debug/net8.0/CQRSVillain.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSPlay.49FCE8FD.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/refint/CQRSVillain.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/ref/CQRSVillain.APP.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/refint/CQRSVillain.APP.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.APP/obj/Debug/net8.0/CQRSVillain.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVillain.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\refint\CQRSVillain.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVillain.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\bin\Debug\net8.0\CQRSVillain.APP.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\bin\Debug\net8.0\CQRSVillain.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\bin\Debug\net8.0\CQRSVillain.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\bin\Debug\net8.0\CQRSVillain.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\bin\Debug\net8.0\CQRSVillain.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVillain.APP.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVillain.APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVillain.APP.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVillain.APP.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVillain.APP.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\CQRSVill.D293E73A.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.APP\obj\Debug\net8.0\ref\CQRSVillain.APP.dll

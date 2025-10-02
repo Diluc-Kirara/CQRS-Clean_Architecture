@@ -1,0 +1,32 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/bin/Debug/net8.0/CQRSStory.Domain.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/bin/Debug/net8.0/CQRSStory.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/bin/Debug/net8.0/CQRSStory.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/refint/CQRSStory.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/ref/CQRSStory.Domain.dll
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.csproj.AssemblyReference.cache
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.AssemblyInfoInputs.cache
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.AssemblyInfo.cs
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.dll
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/refint/CQRSStory.Domain.dll
+/home/milkyway/CQRSStory/src/CQRSStory.Domain/obj/Debug/net8.0/CQRSStory.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\CQRSStory.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\CQRSStory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\CQRSStory.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\CQRSStory.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\CQRSStory.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\CQRSStory.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\refint\CQRSStory.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\CQRSStory.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\bin\Debug\net8.0\CQRSStory.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\bin\Debug\net8.0\CQRSStory.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\bin\Debug\net8.0\CQRSStory.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Domain\obj\Debug\net8.0\ref\CQRSStory.Domain.dll

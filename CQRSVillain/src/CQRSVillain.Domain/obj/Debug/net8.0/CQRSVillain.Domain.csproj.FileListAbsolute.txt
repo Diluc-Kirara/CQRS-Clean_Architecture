@@ -1,0 +1,32 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/bin/Debug/net8.0/CQRSVillain.Domain.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/bin/Debug/net8.0/CQRSVillain.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/bin/Debug/net8.0/CQRSVillain.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/refint/CQRSVillain.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/ref/CQRSVillain.Domain.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.csproj.AssemblyReference.cache
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.AssemblyInfoInputs.cache
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.AssemblyInfo.cs
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/refint/CQRSVillain.Domain.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.Domain/obj/Debug/net8.0/CQRSVillain.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\CQRSVillain.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\CQRSVillain.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\CQRSVillain.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\CQRSVillain.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\CQRSVillain.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\CQRSVillain.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\refint\CQRSVillain.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\CQRSVillain.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\bin\Debug\net8.0\CQRSVillain.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\bin\Debug\net8.0\CQRSVillain.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\bin\Debug\net8.0\CQRSVillain.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Domain\obj\Debug\net8.0\ref\CQRSVillain.Domain.dll

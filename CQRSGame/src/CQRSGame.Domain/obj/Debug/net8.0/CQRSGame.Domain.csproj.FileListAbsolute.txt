@@ -1,0 +1,32 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/bin/Debug/net8.0/CQRSGame.Domain.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/bin/Debug/net8.0/CQRSGame.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/bin/Debug/net8.0/CQRSGame.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/refint/CQRSGame.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/ref/CQRSGame.Domain.dll
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.csproj.AssemblyReference.cache
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.AssemblyInfoInputs.cache
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.AssemblyInfo.cs
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.dll
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/refint/CQRSGame.Domain.dll
+/home/milkyway/CQRSGame/src/CQRSGame.Domain/obj/Debug/net8.0/CQRSGame.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\CQRSGame.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\CQRSGame.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\CQRSGame.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\CQRSGame.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\CQRSGame.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\CQRSGame.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\refint\CQRSGame.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\CQRSGame.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\bin\Debug\net8.0\CQRSGame.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\bin\Debug\net8.0\CQRSGame.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\bin\Debug\net8.0\CQRSGame.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Domain\obj\Debug\net8.0\ref\CQRSGame.Domain.dll

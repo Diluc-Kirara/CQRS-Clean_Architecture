@@ -1,0 +1,32 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/bin/Debug/net8.0/CQRSConsole.Domain.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/bin/Debug/net8.0/CQRSConsole.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/bin/Debug/net8.0/CQRSConsole.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/refint/CQRSConsole.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/ref/CQRSConsole.Domain.dll
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.csproj.AssemblyReference.cache
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.AssemblyInfoInputs.cache
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.AssemblyInfo.cs
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.dll
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/refint/CQRSConsole.Domain.dll
+/home/milkyway/CQRSConsole/src/CQRSConsole.Domain/obj/Debug/net8.0/CQRSConsole.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\CQRSConsole.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\CQRSConsole.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\CQRSConsole.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\CQRSConsole.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\CQRSConsole.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\CQRSConsole.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\refint\CQRSConsole.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\CQRSConsole.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\bin\Debug\net8.0\CQRSConsole.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\bin\Debug\net8.0\CQRSConsole.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\bin\Debug\net8.0\CQRSConsole.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSConsole\src\CQRSConsole.Domain\obj\Debug\net8.0\ref\CQRSConsole.Domain.dll

@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CQRS\\CQRSGift\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BFBD74E-F8E4-4B34-96A9-655983D4E57D}|src\\CQRSGift\\CQRSGift.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\cqrs\\cqrsgift\\src\\cqrsgift\\endpoints\\giftendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BFBD74E-F8E4-4B34-96A9-655983D4E57D}|src\\CQRSGift\\CQRSGift.csproj|solutionrelative:src\\cqrsgift\\endpoints\\giftendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5451D48D-F28D-4609-A87F-AD270D81DC28}|src\\CQRSGift.Domain\\CQRSGift.Domain.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\cqrs\\cqrsgift\\src\\cqrsgift.domain\\entities\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5451D48D-F28D-4609-A87F-AD270D81DC28}|src\\CQRSGift.Domain\\CQRSGift.Domain.csproj|solutionrelative:src\\cqrsgift.domain\\entities\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GiftEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CQRS\\CQRSGift\\src\\CQRSGift\\Endpoints\\GiftEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\CQRSGift\\Endpoints\\GiftEndpoints.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CQRS\\CQRSGift\\src\\CQRSGift\\Endpoints\\GiftEndpoints.cs",
+              "RelativeToolTip": "src\\CQRSGift\\Endpoints\\GiftEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:09:16.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CQRS\\CQRSGift\\src\\CQRSGift.Domain\\Entities\\Gift.cs",
+              "RelativeDocumentMoniker": "src\\CQRSGift.Domain\\Entities\\Gift.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CQRS\\CQRSGift\\src\\CQRSGift.Domain\\Entities\\Gift.cs",
+              "RelativeToolTip": "src\\CQRSGift.Domain\\Entities\\Gift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T19:52:35.476Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

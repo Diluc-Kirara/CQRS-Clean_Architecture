@@ -1,0 +1,41 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.Infastructure.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.Infastructure.runtimeconfig.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/bin/Debug/net8.0/CQRSVillain.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSPlay.F70DF49E.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/refint/CQRSVillain.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.genruntimeconfig.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/ref/CQRSVillain.Infastructure.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/refint/CQRSVillain.Infastructure.dll
+/home/milkyway/CQRSVillain/src/CQRSVillain.Infastructure/obj/Debug/net8.0/CQRSVillain.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\refint\CQRSVillain.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.Infastructure.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.Infastructure.runtimeconfig.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\bin\Debug\net8.0\CQRSVillain.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVill.613F96DC.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\CQRSVillain.Infastructure.genruntimeconfig.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSVillain\src\CQRSVillain.Infastructure\obj\Debug\net8.0\ref\CQRSVillain.Infastructure.dll

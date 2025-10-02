@@ -1,0 +1,41 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.Infastructure.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.Infastructure.runtimeconfig.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/bin/Debug/net8.0/CQRSStory.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSPlay.F70DF49E.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/refint/CQRSStory.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.genruntimeconfig.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/ref/CQRSStory.Infastructure.dll
+/home/milkyway/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.dll
+/home/milkyway/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/refint/CQRSStory.Infastructure.dll
+/home/milkyway/CQRSStory/src/CQRSStory.Infastructure/obj/Debug/net8.0/CQRSStory.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\refint\CQRSStory.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.Infastructure.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.Infastructure.runtimeconfig.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\bin\Debug\net8.0\CQRSStory.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStor.6571FF00.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\CQRSStory.Infastructure.genruntimeconfig.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSStory\src\CQRSStory.Infastructure\obj\Debug\net8.0\ref\CQRSStory.Infastructure.dll

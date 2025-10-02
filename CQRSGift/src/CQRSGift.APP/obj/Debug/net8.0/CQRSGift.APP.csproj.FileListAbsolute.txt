@@ -1,0 +1,33 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/bin/Debug/net8.0/CQRSGift.APP.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/bin/Debug/net8.0/CQRSGift.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/bin/Debug/net8.0/CQRSGift.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/bin/Debug/net8.0/CQRSGift.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/bin/Debug/net8.0/CQRSGift.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSPlay.49FCE8FD.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/refint/CQRSGift.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/ref/CQRSGift.APP.dll
+/home/milkyway/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.dll
+/home/milkyway/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/refint/CQRSGift.APP.dll
+/home/milkyway/CQRSGift/src/CQRSGift.APP/obj/Debug/net8.0/CQRSGift.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\refint\CQRSGift.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\bin\Debug\net8.0\CQRSGift.APP.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\bin\Debug\net8.0\CQRSGift.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\bin\Debug\net8.0\CQRSGift.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\bin\Debug\net8.0\CQRSGift.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\bin\Debug\net8.0\CQRSGift.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.APP.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.APP.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.APP.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.APP.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\CQRSGift.038D8299.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGift\src\CQRSGift.APP\obj\Debug\net8.0\ref\CQRSGift.APP.dll

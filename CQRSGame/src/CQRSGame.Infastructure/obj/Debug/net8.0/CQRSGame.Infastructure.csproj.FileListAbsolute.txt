@@ -1,0 +1,41 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.Infastructure.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.Infastructure.runtimeconfig.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.APP.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.APP.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/bin/Debug/net8.0/CQRSGame.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSPlay.F70DF49E.Up2Date
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/refint/CQRSGame.Infastructure.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.genruntimeconfig.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/ref/CQRSGame.Infastructure.dll
+/home/milkyway/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.dll
+/home/milkyway/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/refint/CQRSGame.Infastructure.dll
+/home/milkyway/CQRSGame/src/CQRSGame.Infastructure/obj/Debug/net8.0/CQRSGame.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\refint\CQRSGame.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.Infastructure.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.Infastructure.runtimeconfig.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.Infastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.Infastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.APP.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.APP.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\bin\Debug\net8.0\CQRSGame.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.F1271BB0.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\CQRSGame.Infastructure.genruntimeconfig.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSGame\src\CQRSGame.Infastructure\obj\Debug\net8.0\ref\CQRSGame.Infastructure.dll

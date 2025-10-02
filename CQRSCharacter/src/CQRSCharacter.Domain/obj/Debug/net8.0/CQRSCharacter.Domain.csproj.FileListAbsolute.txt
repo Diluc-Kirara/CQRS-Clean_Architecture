@@ -1,0 +1,32 @@
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/bin/Debug/net8.0/CQRSCharacter.Domain.deps.json
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/bin/Debug/net8.0/CQRSCharacter.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/bin/Debug/net8.0/CQRSCharacter.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.csproj.AssemblyReference.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.AssemblyInfoInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.AssemblyInfo.cs
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/refint/CQRSCharacter.Domain.dll
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.pdb
+/home/milkyway/Documents/programming/csharpprojects/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/ref/CQRSCharacter.Domain.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.csproj.AssemblyReference.cache
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.AssemblyInfoInputs.cache
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.AssemblyInfo.cs
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.csproj.CoreCompileInputs.cache
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/refint/CQRSCharacter.Domain.dll
+/home/milkyway/CQRSCharacter/src/CQRSCharacter.Domain/obj/Debug/net8.0/CQRSCharacter.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\CQRSCharacter.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\CQRSCharacter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\CQRSCharacter.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\CQRSCharacter.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\CQRSCharacter.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\CQRSCharacter.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\refint\CQRSCharacter.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\CQRSCharacter.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\bin\Debug\net8.0\CQRSCharacter.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\bin\Debug\net8.0\CQRSCharacter.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\bin\Debug\net8.0\CQRSCharacter.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\CQRS\CQRSCharacter\src\CQRSCharacter.Domain\obj\Debug\net8.0\ref\CQRSCharacter.Domain.dll
